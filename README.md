@@ -26,7 +26,7 @@ A full‑featured note‑taking application that runs entirely on your local mac
 - For reminders, browser notifications require permission.
 
 Steps To Run:
- STEP 1:On Xampp (MySQL, Apache) & Terminal ON CMD in the note-it folder
- STEP 2: npm start in terminal
- STEP 3: http://localhost:numbers in browser
+ STEP 1:On Xampp (MySQL, Apache) & Terminal ON CMD in the note-it folder, 
+ STEP 2: npm start in terminal, 
+ STEP 3: http://localhost:numbers in browser, 
  STEP 4: Set up Registery
