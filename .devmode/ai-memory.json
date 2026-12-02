@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "version": 2,
+    "createdAt": "2026-11-04T11:44:45.789Z",
+    "updatedAt": "2026-11-04T11:44:45.793Z"
+  },
+  "identity": {
+    "name": "note-it",
+    "path": "C:\\Users\\Admin\\Desktop\\OM GAUTAM\\AI DEVELOPMENT\\PROJECTS\\note-it",
+    "types": [
+      "Node.js / JavaScript project"
+    ],
+    "entryPoint": "server.js"
+  },
+  "rules": [],
+  "architecture": [
+    {
+      "id": "arch-1",
+      "content": "Dependencies: bcrypt, cors, express, express-session, multer, sqlite3, uuid",
+      "provenance": "FILE_DERIVED",
+      "status": "active",
+      "timestamp": "2026-11-04T11:44:45.790Z",
+      "fileRef": "package.json",
+      "fileHash": "530b083024a72907e3db9dfd31920504"
+    }
+  ],
+  "implementation": [],
+  "issues": [],
+  "decisions": [],
+  "taskContinuity": []
+}
