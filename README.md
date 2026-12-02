@@ -25,7 +25,8 @@ A full‑featured note‑taking application that runs entirely on your local mac
 - Master password is stored hashed; default none – set via Settings.
 - For reminders, browser notifications require permission.
 
-STEP 1:On Xampp (MySQL, Apache) & Terminal ON CMD in the note-it folder
-STEP 2: npm start in terminal
-STEP 3: http://localhost:3000 in browser
-STEP 4: Set up Registery
+Steps To Run:
+ STEP 1:On Xampp (MySQL, Apache) & Terminal ON CMD in the note-it folder
+ STEP 2: npm start in terminal
+ STEP 3: http://localhost:3000 in browser
+ STEP 4: Set up Registery
